@@ -24,5 +24,5 @@ Antes de programar trabajé 12 años en Casa Ametller, varios de ellos como **en
 
 ## 📫 Contacto
 
-- [LinkedIn](https://www.linkedin.com/in/juan-david-caicedo-moreno-504062324/)
+- [LinkedIn](https://www.linkedin.com/in/juan-david-caicedo-moreno/)
 - Correo: Dariplb@gmail.com
