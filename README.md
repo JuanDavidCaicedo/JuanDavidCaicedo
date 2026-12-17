@@ -19,7 +19,7 @@ Antes de programar trabajé 12 años en Casa Ametller, varios de ellos como **en
 
 ## 🎓 Formación y certificados
 
-- CFGS Desarrollo de Aplicaciones Multiplataforma · Linkia FP (2026 – 2028)
+- CFGS Desarrollo de Aplicaciones Multiplataforma · Linkia FP (cursando)
 - Introducción a la Ciberseguridad · Cisco Networking Academy (2026)
 
 ## 📫 Contacto
