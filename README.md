@@ -1,8 +1,8 @@
 # Hola, soy Juan David Caicedo 👋
 
-Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en Linkia FP, Barcelona. Busco **prácticas en desarrollo de software o consultoría SAP**.
+Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en Linkia FP, Barcelona. Busco **prácticas en desarrollo de software**.
 
-Antes de programar trabajé 12 años en Casa Ametller, varios de ellos como **encargado**: coordinaba equipos, turnos e incidencias. De ahí traigo responsabilidad, organización y saber trabajar con personas.
+Antes de programar trabajé 12 años en Casa Ametller, varios de ellos como **encargado**: coordinaba equipos, turnos e incidencias. De ahí traigo responsabilidad, organización y gestión de personal.
 
 ## 🛠️ Tecnologías
 
